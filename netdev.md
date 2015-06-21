@@ -1,5 +1,25 @@
-{"raw":"virbr0-nic:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0\n","iface":"virbr0-nic","rxbytes":0,"rxpackets":0,"rxerrors":0,"rxdrops":0,"rxfifo":0,"rxframe":0,"rxcompressed":0,"rxmulticast":0,"txbytes":0,"txpackets":0,"txerrors":0,"txdrops":0,"txfifo":0,"txframe":0,"txcompressed":0,"txmulticast":0,"file":"/proc/net/dev","host":"coperdragon","type":"netdev","@version":"1","@timestamp":"2015-06-21T17:03:09.691Z"}
-{"raw":"  eth0:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0\n","iface":"eth0","rxbytes":0,"rxpackets":0,"rxerrors":0,"rxdrops":0,"rxfifo":0,"rxframe":0,"rxcompressed":0,"rxmulticast":0,"txbytes":0,"txpackets":0,"txerrors":0,"txdrops":0,"txfifo":0,"txframe":0,"txcompressed":0,"txmulticast":0,"file":"/proc/net/dev","host":"coperdragon","type":"netdev","@version":"1","@timestamp":"2015-06-21T17:03:09.697Z"}
-{"raw":" wlan0: 420868584  607391    0    0    0     0          0         0 133747837  499139    0    0    0     0       0          0\n","iface":"wlan0","rxbytes":420868584,"rxpackets":607391,"rxerrors":0,"rxdrops":0,"rxfifo":0,"rxframe":0,"rxcompressed":0,"rxmulticast":0,"txbytes":133747837,"txpackets":499139,"txerrors":0,"txdrops":0,"txfifo":0,"txframe":0,"txcompressed":0,"txmulticast":0,"file":"/proc/net/dev","host":"coperdragon","type":"netdev","@version":"1","@timestamp":"2015-06-21T17:03:09.701Z"}
-{"raw":"virbr0:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0\n","iface":"virbr0","rxbytes":0,"rxpackets":0,"rxerrors":0,"rxdrops":0,"rxfifo":0,"rxframe":0,"rxcompressed":0,"rxmulticast":0,"txbytes":0,"txpackets":0,"txerrors":0,"txdrops":0,"txfifo":0,"txframe":0,"txcompressed":0,"txmulticast":0,"file":"/proc/net/dev","host":"coperdragon","type":"netdev","@version":"1","@timestamp":"2015-06-21T17:03:09.705Z"}
-{"raw":"    lo: 337699127  686214    0    0    0     0          0         0 337699127  686214    0    0    0     0       0          0\n","iface":"lo","rxbytes":337699127,"rxpackets":686214,"rxerrors":0,"rxdrops":0,"rxfifo":0,"rxframe":0,"rxcompressed":0,"rxmulticast":0,"txbytes":337699127,"txpackets":686214,"txerrors":0,"txdrops":0,"txfifo":0,"txframe":0,"txcompressed":0,"txmulticast":0,"file":"/proc/net/dev","host":"coperdragon","type":"netdev","@version":"1","@timestamp":"2015-06-21T17:03:09.709Z"}
+{
+   "rxbytes" : 421467491,
+   "txfifo" : 0,
+   "iface" : "wlan0",
+   "txbytes" : 134015154,
+   "rxmulticast" : 0,
+   "txerrors" : 0,
+   "@version" : "1",
+   "rxdrops" : 0,
+   "host" : "coperdragon",
+   "@timestamp" : "2015-06-21T17:16:17.165Z",
+   "txdrops" : 0,
+   "type" : "netdev",
+   "rxcompressed" : 0,
+   "file" : "/proc/net/dev",
+   "rxfifo" : 0,
+   "rxframe" : 0,
+   "rxerrors" : 0,
+   "txmulticast" : 0,
+   "txpackets" : 500443,
+   "txcompressed" : 0,
+   "txframe" : 0,
+   "raw" : " wlan0: 421467491  608894    0    0    0     0          0         0 134015154  500443    0    0    0     0       0          0\n",
+   "rxpackets" : 608894
+}
