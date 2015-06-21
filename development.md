@@ -53,3 +53,10 @@ bin/plugin install /your/local/plugin/logstash-input-proc.gem
 - Start Logstash and proceed to test the plugin
 - 
 
+# Publishing Ruby Gemfile
+```
+bundle install
+bundle exec rake vendor
+bundle exec rspec
+bundle exec rake publish_gem
+```
