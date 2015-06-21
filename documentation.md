@@ -4,27 +4,27 @@ I am using the following pages for reference
 - http://man7.org/linux/man-pages/man5/proc.5.html
 - 
 
-[Cpuinfo](cpuinfo.md)
+[Cpuinfo](cpuinfo)
 
-[LoadAverage](loadavg.md)
+[LoadAverage](loadavg)
 
-[Mounts](mounts.md)
+[Mounts](mounts)
 
-[Pidstats](pidstats.md)
+[Pidstats](pidstats)
 
-[Sysipcshm](sysipcshm.md)
+[Sysipcshm](sysipcshm)
 
-[Wireless](wireless.md)
+[Wireless](wireless)
 
-[Crypto](crypto.md)
+[Crypto](crypto)
 
-[DiskStats](diskstats.md)
+[DiskStats](diskstats)
 
-[Meminfo](meminfo.md)
+[Meminfo](meminfo)
 
-[netdev](netdev.md)
+[netdev](netdev)
 
-[VmStats](vmstats.md)
+[VmStats](vmstats)
 
 
 
