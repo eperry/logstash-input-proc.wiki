@@ -1,3 +1,4 @@
+```
 {
    "file" : "/proc/meminfo",
    "meminfo" : {
@@ -48,3 +49,4 @@
    "host" : "coperdragon",
    "@timestamp" : "2015-06-21T17:16:14.316Z"
 }
+```

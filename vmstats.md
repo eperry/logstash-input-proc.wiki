@@ -1,3 +1,4 @@
+```
 {
    "host" : "coperdragon",
    "file" : "/proc/vmstat",
@@ -122,3 +123,4 @@
    },
    "@version" : "1"
 }
+```

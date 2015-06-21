@@ -1,3 +1,4 @@
+```
 {
    "file" : "/proc/net/wireless",
    "missedBeacon" : 0,
@@ -18,3 +19,4 @@
    "status" : 0,
    "linkQuality" : 68
 }
+```

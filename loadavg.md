@@ -1,3 +1,4 @@
+```
 {
    "file" : "/proc/loadavg",
    "loadavg" : {
@@ -13,3 +14,4 @@
    "@timestamp" : "2015-06-21T17:16:14.314Z",
    "type" : "loadavg"
 }
+```

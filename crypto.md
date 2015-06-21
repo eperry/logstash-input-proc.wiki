@@ -1,3 +1,4 @@
+```
 {
    "@timestamp" : "2015-06-21T17:16:17.208Z",
    "crypto" : {
@@ -22,3 +23,4 @@
    "host" : "coperdragon",
    "file" : "/proc/crypto"
 }
+```

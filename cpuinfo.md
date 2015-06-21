@@ -1,3 +1,4 @@
+```
 {
    "cpuinfo" : {
       "fpu_exception" : "yes",
@@ -121,3 +122,4 @@
    "type" : "cpuinfo",
    "file" : "/proc/cpuinfo"
 }
+```
