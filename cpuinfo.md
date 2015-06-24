@@ -1,3 +1,7 @@
+# Sample output
+
+Parsing the /proc/cpuinfo   here is an example event
+
 ```
 {
    "cpuinfo" : {
@@ -122,8 +126,5 @@
    "type" : "cpuinfo",
    "file" : "/proc/cpuinfo"
 }
-<<<<<<< HEAD
 ```
-=======
-```
->>>>>>> 804a7745fb078d0bb03c9c3ff600db592c09925e
+
