@@ -34,7 +34,8 @@ I am using the following pages for reference http://man7.org/linux/man-pages/man
 ${LS_HOME}/bin/plugin install logstash-input-proc
 ```
 
-## Example Config features enabled (see the logstash.conf in the repo for the most current example settings)
+## Example Config features enabled 
+(see the logstash.conf in the repo for the most current example settings)
 ```ruby
 input {
     proc {
