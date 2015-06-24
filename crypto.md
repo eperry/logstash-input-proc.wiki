@@ -1,3 +1,6 @@
+# Sample Output 
+
+Parsing the /proc/crypto file here is an example event
 ```
 {
    "@timestamp" : "2015-06-21T17:16:17.208Z",
