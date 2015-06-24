@@ -1,3 +1,6 @@
+#Sample Output 
+
+Parsing the /proc/diskstats  file   here is an example 1 event output. 
 ```
 {
    "dev" : "sda7",
