@@ -1,4 +1,7 @@
-I have created Mapping templates for Elasticsearch,  they are located in the ${GITHUB}/ElasticSearch/templates directory and should be copied to you ${es_home}/conf/templates
+I have created Mapping templates for Elasticsearch, 
+
+There is a new initES.sh script to initialize the Templates for proc-* indexes
+
 
 
 
